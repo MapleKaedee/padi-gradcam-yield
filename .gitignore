@@ -1,0 +1,24 @@
+# Byte-compiled / Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local datasets & generated experiment outputs
+data/
+outputs/
+
+# Model checkpoints & archives
+*.pt
+*.pth
+*.zip
+
+# Secrets & environment variables
+kaggle.json
+.env
+
+# OS metadata
+.DS_Store
+Thumbs.db
